@@ -32,5 +32,3 @@ except requests.exceptions.HTTPError as e:
 except requests.exceptions.RequestException as e:
     print('Не удалось подключиться', e)
     
-вывод - 
-Не удалось подключиться HTTPSConnectionPool(host='jsonplaceholder.typicode.com', port=443): Max retries exceeded with url: /users (Caused by NameResolutionError("HTTPSConnection(host='jsonplaceholder.typicode.com', port=443): Failed to resolve 'jsonplaceholder.typicode.com' ([Errno 11001] getaddrinfo failed)"))
